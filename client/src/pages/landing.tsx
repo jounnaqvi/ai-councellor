@@ -11,7 +11,7 @@ export default function Landing() {
           <div className="p-2 bg-primary/10 rounded-lg">
             <GraduationCap className="w-6 h-6 text-primary" />
           </div>
-          <span className="font-display font-bold text-xl">UniGuide.ai</span>
+          <span className="font-display font-bold text-xl">JaunNaqvi.ai</span>
         </div>
         <div className="flex items-center gap-4">
           <Link href="/login">

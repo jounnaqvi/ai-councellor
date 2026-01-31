@@ -29,7 +29,7 @@ export function Sidebar() {
           <div className="p-2 bg-primary/10 rounded-lg">
             <GraduationCap className="w-6 h-6 text-primary" />
           </div>
-          <span className="font-display font-bold text-xl">UniGuide.ai</span>
+          <span className="font-display font-bold text-xl">Jaun NAqvi.ai</span>
         </div>
       </div>
 

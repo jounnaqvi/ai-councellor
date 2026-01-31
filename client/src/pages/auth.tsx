@@ -165,7 +165,7 @@ function AuthLayout({ children, title, subtitle }: { children: React.ReactNode; 
           <div className="p-2 bg-white/10 rounded-lg backdrop-blur-sm">
             <GraduationCap className="w-6 h-6" />
           </div>
-          <span className="font-display font-bold text-xl">UniGuide.ai</span>
+          <span className="font-display font-bold text-xl">JaunNaqvi.ai</span>
         </div>
         <div className="space-y-6">
           <blockquote className="text-3xl font-display font-bold leading-snug">
